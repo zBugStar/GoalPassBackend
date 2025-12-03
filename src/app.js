@@ -8,6 +8,10 @@ import matchesRoutes from "./routes/matches.js";
 import soccerStandsRoutes from "./routes/soccerStands.js";
 import ticketsRoutes from "./routes/tickets.js";
 import transactionsRoutes from "./routes/transactions.js";
+import matchSimulationsRoutes from "./routes/matchSimulations.js";
+import simulationEventsRoutes from "./routes/simulationEvents.js";
+import matchSimulationsAdminRoutes from "./routes/admin/matchSimulationsAdmin.js";
+import simulationEventsAdminRoutes from "./routes/admin/simulationEventsAdmin.js";
 import { sequelize } from "../db.js";
 
 dotenv.config();
@@ -31,6 +35,12 @@ app.use("/api/stands", soccerStandsRoutes);
 app.use("/api/tickets", ticketsRoutes);
 // Transactions (payments) - users can create and list their own; admin manages all
 app.use("/api/transactions", transactionsRoutes);
+// Match simulations and simulation events
+app.use("/api/match-simulations", matchSimulationsRoutes);
+app.use("/api/simulation-events", simulationEventsRoutes);
+// Admin routes for simulations and events
+app.use("/api/admin/match-simulations", matchSimulationsAdminRoutes);
+app.use("/api/admin/simulation-events", simulationEventsAdminRoutes);
 
 // Salud básica
 app.get("/", (req, res) => res.json({ ok: true }));

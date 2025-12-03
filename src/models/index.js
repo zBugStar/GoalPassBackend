@@ -6,8 +6,10 @@ import SoccerStand from "./soccerStand.js";
 import Ticket from "./ticket.js";
 import MatchStandPrice from "./matchStandPrice.js";
 import Transaction from "./transaction.js";
+import MatchSimulation from "./matchSimulation.js";
+import SimulationEvent from "./simulationEvent.js";
 
-export { User, Team, Match, SoccerStand, Ticket, MatchStandPrice, Transaction };
+export { User, Team, Match, SoccerStand, Ticket, MatchStandPrice, Transaction, MatchSimulation, SimulationEvent };
 
 export default {
 	User,
@@ -17,4 +19,6 @@ export default {
 	Ticket,
 	MatchStandPrice,
 	Transaction,
+	MatchSimulation,
+	SimulationEvent,
 };
